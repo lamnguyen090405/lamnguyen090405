@@ -25,7 +25,19 @@ My goal is to transform AI research into practical applications that solve real-
 ## 📫 Connect With Me
 
 ---
+## 🌟 Featured Projects
 
+<p align="center">
+  <a href="https://github.com/lamnguyen090405/Study-Assistant">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lamnguyen090405&repo=Study-Assistant&theme=tokyonight&hide_border=true" />
+  </a>
+
+  <a href="https://github.com/lamnguyen090405/VNText-Summary">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lamnguyen090405&repo=VNText-Summary&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+---
 ## ⚙️ Tech Stack
 
 ### 💻 Languages
@@ -63,33 +75,6 @@ My goal is to transform AI research into practical applications that solve real-
 * Generative AI
 
 ---
-
-## 📊 GitHub Statistics
-
----
-
-## 🌟 Featured Projects
-
-### 🤖 AI Study Assistant — Intelligent Learning Platform
-
-AI-powered educational platform integrating NLP, LLMs, and RAG technologies to support personalized learning experiences.
-
-**Tech Stack**
-
-`Python` • `LangChain` • `FastAPI` • `LLMs` • `RAG`
-
----
-
-### 📝 Vietnamese Text Summarizer
-
-Vietnamese text summarization system that generates concise and meaningful summaries from long-form Vietnamese documents.
-
-**Tech Stack**
-
-`Python` • `NLP` • `Transformers` • `Deep Learning`
-
----
-
 ## 🎯 Current Learning Goals
 
 * Advanced RAG Architectures
