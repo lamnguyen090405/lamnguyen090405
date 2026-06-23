@@ -20,7 +20,7 @@
 
 </p>
 
-I'm a third-year Artificial Intelligence student passionate about building intelligent systems using **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Large Language Models (LLMs)**, and **Retrieval-Augmented Generation (RAG)**.
+I'm a third-year Artificial Intelligence student passionate about building intelligent systems using **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Large Language Models (LLMs)**, and **Retrieval-Augmented Generation (RAG)**, **Agentic AI**, **AI Agents**.
 
 My goal is to transform AI research into practical applications that solve real-world problems.
 
@@ -34,23 +34,6 @@ My goal is to transform AI research into practical applications that solve real-
 * 🔍 Exploring Retrieval-Augmented Generation (RAG) and AI Agents
 * 📚 Experienced with Machine Learning and Deep Learning
 * ⚡ Building AI-powered applications and intelligent learning systems
-
----
-## 🌟 Featured Projects
-
-### 🤖 AI Study Assistant
-
-[![Repo](https://img.shields.io/badge/GitHub-Study--Assistant-181717?style=for-the-badge&logo=github)](https://github.com/lamnguyen090405/Study-Assistant)
-
-Intelligent learning platform powered by NLP, LLMs and RAG.
-
----
-
-### 📝 Vietnamese Text Summarizer
-
-[![Repo](https://img.shields.io/badge/GitHub-VNText--Summary-181717?style=for-the-badge&logo=github)](https://github.com/lamnguyen090405/VNText-Summary)
-
-Vietnamese text summarization using NLP and Deep Learning.
 
 ---
 ## ⚙️ Tech Stack
